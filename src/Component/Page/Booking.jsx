@@ -2,7 +2,7 @@ import { FaAddressBook, FaBuilding, FaGlassMartiniAlt, FaPlane, FaWalking } from
 import Header from "../Header";
 import { MdGroups2 } from "react-icons/md";
 import { SiHsbc } from "react-icons/si";
-import "../page/Booking.css";
+import "./Booking.css";
 
 
 

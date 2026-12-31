@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Header from "../Header";
-import "../page/Deals.css"
+import "./Deals.css"
 import AirSit from "../../assets/AirSit.png";
 import AirSit1 from "../../assets/AirSit1.png";
 import AirSit2 from "../../assets/AirSit2.png";

@@ -1,4 +1,4 @@
-import "../page/CheckIn.css";
+import "./CheckIn.css";
 import Header from "../Header";
 import { FaBuilding, FaGlassMartiniAlt, FaPlane, FaWalking } from "react-icons/fa";
 import { FaUserGroup } from "react-icons/fa6";
