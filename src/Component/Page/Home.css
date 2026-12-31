@@ -1,0 +1,25 @@
+.home-main {
+    width: 100%;
+    padding-top: 100px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .home-main {
+        padding-top: 90px;
+    }
+}
+
+@media (max-width: 480px) {
+    .home-main {
+        padding-top: 85px;
+    }
+
+    .backgroundImage {
+        width: calc(100% - 20px);
+        height: auto;
+        min-height: 600px;
+        margin: 10px auto 25px;
+        border-radius: 22px;
+    }
+}

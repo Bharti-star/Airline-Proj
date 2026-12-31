@@ -1,0 +1,200 @@
+<!-- /* import { Link } from "react-router-dom";
+import "../Component/NavBar.css"
+import { useState } from "react";
+import FrontPage from "./FrontPage";
+function NavBar() {
+    const [showLogin, setShowLogin] = useState(false);
+    const [showMenu, setShowMenu] = useState(false);
+
+    return (
+        <>
+
+            <div style={{ display: "flex" }}>
+                <div className="head">
+                    <li 
+                        onMouseEnter={() => setShowMenu(true)}
+                        onMouseLeave={() => setShowMenu(false)}
+                    >
+                        <div>
+
+                            <Link to={'/'} className="text-light link">Home</Link>
+                            <Link to={'/book'} className="text-light link">Book </Link>
+                            {showMenu && (
+                               <div className="mega-menu">
+                                    <div className="links">
+                                        <h3>Book</h3>
+                                        <a href="/">Company</a>
+                                        <a href="/">Team</a>
+                                        <a href="/">Mission</a>
+                                        <a href="/">Contact</a>
+                                    </div>
+
+                                    <div className="cards">
+                                        <div className="card">
+                                            <h2>Our Story</h2>
+                                            <p>Learn about our journey.</p>
+                                        </div>
+
+                                        <div className="card">
+                                            <h2>Vision</h2>
+                                            <p>Building the future together.</p>
+                                        </div>
+                                    </div>
+                                </div> 
+                            )}
+
+                            <Link to={'/trips'} className="text-light link">Trips</Link>
+                            {showMenu && (
+                                <div className="mega-menu">
+                                    <div className="links">
+                                        <h3>Book</h3>
+                                        <a href="/">Company</a>
+                                        <a href="/">Team</a>
+                                        <a href="/">Mission</a>
+                                        <a href="/">Contact</a>
+                                    </div>
+
+                                    <div className="cards">
+                                        <div className="card">
+                                            <h2>Our Story</h2>
+                                            <p>Learn about our journey.</p>
+                                        </div>
+
+                                        <div className="card">
+                                            <h2>Vision</h2>
+                                            <p>Building the future together.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            )}
+
+                            <Link to={'/checkIn'} className="text-light link"> Check-in</Link>
+                            {showMenu && (
+                                <div className="mega-menu">
+                                    <div className="links">
+                                        <h3>Book</h3>
+                                        <a href="/">Company</a>
+                                        <a href="/">Team</a>
+                                        <a href="/">Mission</a>
+                                        <a href="/">Contact</a>
+                                    </div>
+
+                                    <div className="cards">
+                                        <div className="card">
+                                            <h2>Our Story</h2>
+                                            <p>Learn about our journey.</p>
+                                        </div>
+
+                                        <div className="card">
+                                            <h2>Vision</h2>
+                                            <p>Building the future together.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            )}
+                            <Link to={'/deals'} className="text-light link">Deals & Offer </Link>
+                            {showMenu && (
+                                <div className="mega-menu">
+                                    <div className="links">
+                                        <h3>Book</h3>
+                                        <a href="/">Company</a>
+                                        <a href="/">Team</a>
+                                        <a href="/">Mission</a>
+                                        <a href="/">Contact</a>
+                                    </div>
+
+                                    <div className="cards">
+                                        <div className="card">
+                                            <h2>Our Story</h2>
+                                            <p>Learn about our journey.</p>
+                                        </div>
+
+                                        <div className="card">
+                                            <h2>Vision</h2>
+                                            <p>Building the future together.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            )}
+
+
+                            <div className="head">
+                                <div className="link">
+                                    <i className="bi bi-arrow-up-right text-light "></i>
+                                    <Link to={'/booking'} className="text-light link ">Booking Now </Link>
+
+                                </div>
+                                <Link to={'/login'} className="text-light link" onClick={() => setShowLogin(true)}>Login </Link>
+
+                            </div>
+
+                            {showLogin && (
+                                <div className="login-overlay" onClick={() => setShowLogin(false)}>
+                                    <div className="login-box" onClick={(e) => e.stopPropagation()}>
+                                        <h2>Hello there</h2>
+                                        <p>Log in to save up to 10% on your booking</p>
+                                        <input type="text" placeholder="Username" />
+                                        <input type="password" placeholder="Password" />
+                                        <button>Login</button>
+
+                                    </div>
+                                </div >
+                            )
+                            }
+
+                        </div>
+                    </li>
+                </div>
+
+            </div >
+        </>
+    )
+}
+export default NavBar;
+
+
+
+
+import { useState } from "react";
+import "./Navbar.css";
+
+export default function Navbar() {
+  const [showMenu, setShowMenu] = useState(false);
+
+  return (
+    <nav className="navbar">
+      <ul>
+        <li
+          onMouseEnter={() => setShowMenu(true)}
+          onMouseLeave={() => setShowMenu(false)}
+        >
+          <a href="/">About</a>
+
+          {showMenu && (
+            <div className="mega-menu">
+              <div className="links">
+                <h3>About</h3>
+                <a href="/">Company</a>
+                <a href="/">Team</a>
+                <a href="/">Mission</a>
+                <a href="/">Contact</a>
+              </div>
+
+              <div className="cards">
+                <div className="card">
+                  <h2>Our Story</h2>
+                  <p>Learn about our journey.</p>
+                </div>
+
+                <div className="card">
+                  <h2>Vision</h2>
+                  <p>Building the future together.</p>
+                </div>
+              </div>
+            </div>
+          )}
+        </li>
+      </ul>
+    </nav>
+  );
+} */ -->

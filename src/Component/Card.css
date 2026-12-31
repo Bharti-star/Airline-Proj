@@ -1,0 +1,58 @@
+.card {
+  width: 220px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  margin: 10px;
+  overflow: auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* .card h3 {
+  margin-top: 0;
+  font-size: 16px;
+} */
+
+.card p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.card.dark {
+  background: #003366;
+  color: white;
+}
+
+.card.light:hover {
+  background: #e0e0e0;
+  color: black;
+}
+
+.card:hover {
+  background: #003366;
+  color: white;
+
+}
+
+p {
+  color: black;
+}
+
+
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+
+}
+
+.paraCard {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.container{
+  display: flex;
+  flex-wrap: wrap;
+}
+

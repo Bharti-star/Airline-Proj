@@ -1,0 +1,129 @@
+
+#trips {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: clip;
+}
+
+/* Dropdown */
+
+.trips-menu {
+    position: absolute;
+    top: 130px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: min(600px, calc(100% - 40px));
+    min-height: 300px;
+
+    background: linear-gradient(
+        270deg,
+        #0077B6 0%,
+        #0096C7 50%,
+        #00B4D8 100%
+    );
+
+    border-radius: 25px;
+    padding: 25px 20px;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+
+    z-index: 1000;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+/* Columns */
+
+.menu-column {
+    min-width: 0;
+}
+
+.menu-column h5 {
+    color: white;
+    font-size: 15px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.menu-column h5:not(:first-child) {
+    margin-top: 22px;
+}
+
+.menu-column p {
+    color: white;
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+    transition: color 0.25s ease;
+}
+
+.menu-column p:hover {
+    color: #C8E838;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .trips-menu {
+        top: 110px;
+        width: calc(100% - 40px);
+        padding: 22px 18px;
+        gap: 15px;
+    }
+
+    .menu-column h5 {
+        font-size: 14px;
+    }
+
+    .menu-column p {
+        font-size: 11px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .trips-menu {
+        top: 100px;
+        left: 50%;
+        transform: translateX(-50%);
+
+        width: calc(100% - 25px);
+        min-height: auto;
+
+        grid-template-columns: 1fr;
+        gap: 20px;
+
+        padding: 22px;
+        border-radius: 22px;
+    }
+
+    .menu-column h5 {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .menu-column h5:not(:first-child) {
+        margin-top: 18px;
+    }
+
+    .menu-column p {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+}
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+    .trips-menu {
+        width: calc(100% - 20px);
+        padding: 18px;
+    }
+}

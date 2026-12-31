@@ -1,0 +1,63 @@
+.BookNow-parent {
+    display: flex;
+    gap: 20px;
+    align-content: center;
+    /* margin-left: 170px;
+    margin-right: 170px; */
+    padding: 20px;
+    border-radius: 40px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.BookNow-parent li {
+    font-size: small;
+    margin-top: 18px;
+
+}
+
+.BookNow-parent ul {
+    list-style: none;
+}
+
+.BookNow-parent ul p {
+    color: #43453D;
+}
+
+.div-4-card {
+    width: 240px;
+    height: 240px;
+    border-radius: 40px;
+    opacity: 1;
+    padding: 20px;
+    color: #ffffff;
+    background: linear-gradient(125.99deg, #0077B6 34.31%, #0096C7 55.09%, #00B4D8 78.46%);
+}
+
+.div-4-card button {
+    font-size: x-small;
+    color: black;
+    width: 120px;
+    height: 25px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 100px;
+}
+
+.div-4-card h6 {
+    font-size: xx-small;
+    margin-left: 100px;
+}
+
+.div-4-card div {
+    width: 278;
+    height: 61;
+    top: 189px;
+    left: 9px;
+    border-radius: 20px;
+    opacity: 1;
+    background: #00000040;
+    color: #ffffff;
+    font-size: small;
+    padding: 5px;
+    margin-top: 20px;
+}

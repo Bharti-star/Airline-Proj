@@ -1,0 +1,656 @@
+
+/* =====================================
+   MAIN BOOK PAGE
+===================================== */
+
+.book-page {
+    width: 100%;
+    min-height: 100vh;
+    padding: 125px 25px 50px;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
+.BookNow-parent {
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 30px;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+    gap: 25px;
+
+    background: white;
+    border-radius: 35px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+    box-sizing: border-box;
+}
+
+/* =====================================
+   INFORMATION SECTIONS
+===================================== */
+
+.book-section {
+    width: 100%;
+    min-width: 0;
+}
+
+.BookNow-parent ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.BookNow-parent ul p {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+
+    color: #43453D;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 10px 0 25px;
+}
+
+.BookNow-parent li {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 28px;
+    margin-top: 18px;
+
+    color: #43453D;
+    font-size: 15px;
+    text-align: left;
+
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.BookNow-parent li:hover {
+    color: #0077B6;
+}
+
+/* =====================================
+   ICONS
+===================================== */
+
+.BookNow-parent svg {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    color: #0077B6;
+}
+
+/* =====================================
+   LOGIN CARD - COMMON
+===================================== */
+
+.div-4-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 250px;
+
+    padding: 20px;
+    border-radius: 30px;
+    box-sizing: border-box;
+
+    color: white;
+
+    background: linear-gradient(
+        125.99deg,
+        #0077B6 34.31%,
+        #0096C7 55.09%,
+        #00B4D8 78.46%
+    );
+}
+
+.div-4-card h3 {
+    text-align: left;
+    margin: 5px 0 20px;
+    color: white;
+    font-size: 22px;
+}
+
+.div-4-card h6 {
+    color: white;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.div-4-card .login-as {
+    margin: 35px 0 15px;
+    text-align: left;
+}
+
+/* =====================================
+   LOGIN BUTTONS
+===================================== */
+
+.div-btn {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 7px;
+}
+
+.div-btn button {
+    background-color: #C8E838;
+
+    min-height: 30px;
+    border-radius: 50px;
+    border: none;
+
+    font-size: 11px;
+    padding: 6px 10px;
+
+    cursor: pointer;
+
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.div-btn button:hover {
+    background-color: white;
+    color: #0077B6;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   DESKTOP - ABOVE 1000px
+===================================== */
+
+
+/* =====================================
+   DESKTOP BOOK PAGE - FINAL DESIGN
+===================================== */
+
+@media screen and (min-width: 1001px) {
+
+    .book-page {
+        width: 100%;
+        padding: 125px 20px 50px;
+        box-sizing: border-box;
+    }
+
+    .BookNow-parent {
+        width: 100%;
+        max-width: 880px;
+        margin: 0 auto;
+
+        display: grid;
+        grid-template-columns: 1.15fr 1.2fr 0.9fr 236px;
+
+        align-items: start;
+        gap: 18px;
+
+        padding: 20px;
+        border-radius: 30px;
+        box-sizing: border-box;
+    }
+
+    /* Information Sections */
+
+    .book-section {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .BookNow-parent ul p {
+        font-size: 16px;
+        gap: 8px;
+        margin: 10px 0 22px;
+        white-space: nowrap;
+    }
+
+    .BookNow-parent li {
+        font-size: 13px;
+        gap: 8px;
+        margin-top: 18px;
+        white-space: nowrap;
+    }
+
+    .BookNow-parent svg {
+        width: 17px;
+        height: 17px;
+        flex-basis: 17px;
+    }
+
+    /* Login Card */
+
+    .div-4-card {
+        width: 236px;
+        height: 236px;
+        min-height: 236px;
+
+        padding: 20px;
+        border-radius: 40px;
+
+        display: flex;
+        flex-direction: column;
+
+        box-sizing: border-box;
+    }
+
+    .div-4-card h3 {
+        font-size: 25px;
+        font-weight: 400;
+        margin: 15px 0 12px;
+        text-align: left;
+    }
+
+    .div-4-card > h6:not(.login-as) {
+        width: 100%;
+        margin: 0;
+        font-size: 12px;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .div-4-card .login-as {
+        font-size: 12px;
+        margin: 35px 0 18px;
+        text-align: left;
+    }
+
+    /* Login Buttons - Horizontal */
+
+    .div-4-card .div-btn {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+
+        justify-content: space-between;
+        align-items: center;
+
+        width: 100%;
+        gap: 3px;
+        padding: 0;
+
+        background: transparent;
+    }
+
+    .div-4-card .div-btn button {
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+
+        min-height: 25px;
+        padding: 5px 3px;
+
+        font-size: 9px;
+        white-space: nowrap;
+        border-radius: 20px;
+    }
+}
+
+
+/* =====================================
+   TABLET - 601px TO 1000px
+===================================== */
+
+@media screen and (min-width: 601px) and (max-width: 1000px) {
+
+    .book-page {
+        padding: 110px 20px 40px;
+    }
+
+    .BookNow-parent {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 35px;
+        padding: 25px;
+    }
+
+    .book-section {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .div-4-card {
+        width: 100%;
+        max-width: 370px;
+        min-height: 250px;
+        padding: 22px;
+    }
+
+    .div-4-card h3 {
+        font-size: 25px;
+    }
+
+    .div-4-card .login-as {
+        margin-top: 30px;
+    }
+
+    .div-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+
+        padding: 10px;
+        background: rgba(0, 0, 0, 0.15);
+        border-radius: 20px;
+    }
+
+    .div-btn button {
+        width: 148px;
+        min-height: 38px;
+        border-radius: 10px;
+    }
+}
+
+/* =====================================
+   MOBILE - 600px AND BELOW
+===================================== */
+
+@media screen and (max-width: 600px) {
+
+    .book-page {
+        padding: 100px 15px 30px;
+    }
+
+    .BookNow-parent {
+        width: 100%;
+
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 30px;
+        padding: 22px;
+
+        border-radius: 25px;
+    }
+
+    .book-section {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .BookNow-parent ul p {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .BookNow-parent li {
+        font-size: 15px;
+        margin-top: 14px;
+    }
+
+    /* Compact Mobile Login Card */
+
+    .div-4-card {
+        width: min(100%, 245px);
+        min-height: 213px;
+        height: auto;
+
+        margin: 0 auto;
+        padding: 22px 20px;
+
+        display: flex;
+        flex-direction: column;
+
+        border-radius: 28px;
+        box-sizing: border-box;
+    }
+
+    .div-4-card h3 {
+        font-size: 18px;
+        margin: 25px 0 3px;
+        text-align: left;
+    }
+
+    .div-4-card h6 {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .div-4-card .login-as {
+        margin: 40px 0 30px;
+        font-size: 12px;
+    }
+
+    /* Three Buttons in One Row */
+
+    .div-4-card .div-btn {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+
+        justify-content: space-between;
+        align-items: center;
+
+        gap: 4px;
+        width: 100%;
+    }
+
+    .div-4-card .div-btn button {
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+
+        min-height: 24px;
+        padding: 5px 2px;
+
+        font-size: 9px;
+        white-space: nowrap;
+        border-radius: 30px;
+    }
+}
+
+/* =====================================
+   VERY SMALL MOBILE
+===================================== */
+
+@media screen and (max-width: 380px) {
+
+    .book-page {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .BookNow-parent {
+        padding: 18px;
+        gap: 22px;
+    }
+
+    .div-4-card {
+        padding: 18px 15px;
+    }
+
+    .div-4-card h3 {
+        font-size: 17px;
+    }
+
+    .div-4-card .login-as {
+        margin-top: 30px;
+    }
+
+    .div-4-card .div-btn {
+        gap: 3px;
+    }
+
+    .div-4-card .div-btn button {
+        font-size: 8px;
+    }
+}
+
+
+
+/* Desktop - Login Card Alignment Correction */
+
+@media screen and (min-width: 1001px) {
+
+    .book-page .BookNow-parent {
+        display: grid !important;
+        grid-template-columns: 1.15fr 1.2fr 0.9fr 236px !important;
+        width: min(100%, 880px) !important;
+        max-width: 880px !important;
+        gap: 18px !important;
+        padding: 20px !important;
+        box-sizing: border-box !important;
+    }
+
+    .book-page .div-4-card {
+        width: 236px !important;
+        min-width: 236px !important;
+        max-width: 236px !important;
+        height: 236px !important;
+        min-height: 236px !important;
+
+        padding: 20px !important;
+        border-radius: 40px !important;
+        box-sizing: border-box !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+        overflow: visible !important;
+    }
+
+    .book-page .div-4-card h3 {
+        font-size: 25px !important;
+        white-space: nowrap !important;
+        margin: 15px 0 12px !important;
+    }
+
+    .book-page .div-4-card > h6:not(.login-as) {
+        width: 100% !important;
+        text-align: center !important;
+        margin: 0 !important;
+        font-size: 12px !important;
+    }
+
+    .book-page .div-4-card .login-as {
+        margin: 35px 0 18px !important;
+    }
+
+    .book-page .div-4-card .div-btn {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        gap: 3px !important;
+        padding: 0 !important;
+        background: transparent !important;
+    }
+
+    .book-page .div-4-card .div-btn button {
+        flex: 1 1 0 !important;
+        width: auto !important;
+        min-width: 0 !important;
+        padding: 5px 2px !important;
+        font-size: 9px !important;
+        white-space: nowrap !important;
+        border-radius: 20px !important;
+    }
+}
+
+
+/* Fix Login Buttons - Desktop */
+
+@media screen and (min-width: 1001px) {
+
+    .book-page .div-4-card .div-btn {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+
+        width: 100% !important;
+        gap: 5px !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .book-page .div-4-card .div-btn button {
+        display: inline-flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+
+        flex: 0 0 calc((100% - 10px) / 3) !important;
+        width: calc((100% - 10px) / 3) !important;
+        min-width: 0 !important;
+        max-width: none !important;
+
+        height: 30px !important;
+        padding: 0 3px !important;
+
+        background: #C8E838 !important;
+        color: #222222 !important;
+
+        border: none !important;
+        border-radius: 20px !important;
+
+        font-size: 9px !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        box-sizing: border-box !important;
+    }
+}
+
+
+/* Final Login Button Fix */
+
+@media screen and (min-width: 1001px) {
+
+    .book-page .div-4-card {
+        overflow: hidden !important;
+    }
+
+    .book-page .div-4-card .div-btn {
+        position: static !important;
+        display: grid !important;
+
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        width: 100% !important;
+        max-width: 100% !important;
+
+        gap: 5px !important;
+        margin: 0 !important;
+        padding: 0 !important;
+
+        box-sizing: border-box !important;
+    }
+
+    .book-page .div-4-card .div-btn button {
+        position: static !important;
+        display: flex !important;
+
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 100% !important;
+        height: 30px !important;
+
+        padding: 0 2px !important;
+        margin: 0 !important;
+
+        justify-content: center !important;
+        align-items: center !important;
+
+        background: #C8E838 !important;
+        color: #222 !important;
+
+        border: none !important;
+        border-radius: 20px !important;
+
+        font-size: 9px !important;
+        white-space: nowrap !important;
+        box-sizing: border-box !important;
+    }
+}

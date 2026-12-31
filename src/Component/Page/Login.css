@@ -1,0 +1,126 @@
+/* 
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  z-index: 1000;
+}
+
+.home {
+  height: 100vh;
+  background: url(../assets/AirFront.png) no-repeat center center;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.login-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.login-box {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+
+}
+
+.login-box input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  color: black;
+} */
+
+
+.parent-login-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px;
+    border-radius: 40px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    width: 620px;
+    height: 330px;
+    border-radius: 40px;
+    border-width: 1px;
+    opacity: 1;
+    color: #ffffff;
+    padding: 20px;
+    background-color: pink;
+    background: linear-gradient(125.99deg, #0077B6 34.31%, #0096C7 55.09%, #00B4D8 78.46%);
+
+}
+
+.image {
+    width: 300px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 40px;
+    opacity: 1;
+    /* background-color: blue; */
+}
+
+.form{
+    color: #ffffff;
+}
+
+.form input {
+    width: 250px;
+    height: 27px;
+    margin: 6px;
+    padding: 5px;
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 14px;
+    border-width: 1px;
+    opacity: 1;
+
+}
+
+form button {
+    width: 250px;
+    height: 30px;
+    border-radius: 40px;
+    border-width: 1px;
+    opacity: 1;
+    margin: 10px;
+    background-color: #5BD1D9;
+    border: 0.1px solid black;
+    font-size: small;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.form p{
+    color: #ffffff;
+    
+}
+
+.form p button{
+    height: 25px;
+    width: 65px;
+    background-color: #5BD1D9;
+    border: 0.1px solid black;
+    border-radius: 40px;
+    font-size: smaller;
+    /* color: #ffffff; */
+}

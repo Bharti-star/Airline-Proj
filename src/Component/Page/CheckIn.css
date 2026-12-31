@@ -1,0 +1,24 @@
+.Check-div {
+    display: flex;
+    gap: 100px;
+    padding: 20px;
+    align-content: center;
+    margin-left: 180px;
+    margin-right: 180px;
+    margin-top: 150px;
+    margin-bottom: 50PX;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 40px;
+}
+
+.Check-div li {
+    font-size: small;
+    margin-top: 15px;
+    list-style: none;
+}
+
+.Check-div p {
+    margin-bottom: 35px;
+    color: #43453D;
+    margin-top: 50px;
+}

@@ -1,0 +1,72 @@
+.parent-login-div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 150px;
+    border-radius: 40px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    width: 800px;
+    height: 350px;
+    border-radius: 40px;
+    border-width: 1px;
+    opacity: 1;
+    color: #ffffff;
+    padding: 20px;
+    background-color: pink;
+    background: linear-gradient(125.99deg, #0077B6 34.31%, #0096C7 55.09%, #00B4D8 78.46%);
+
+}
+
+.image {
+    width: 800px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 40px;
+    opacity: 1;
+    
+}
+
+.form{
+    color: #ffffff;
+}
+
+.form input {
+    width: 250px;
+    height: 27px;
+    margin: 6px;
+    padding: 5px;
+    background-color: transparent;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 14px;
+    border-width: 1px;
+    opacity: 1;
+
+}
+
+form button {
+    width: 250px;
+    height: 30px;
+    border-radius: 40px;
+    border-width: 1px;
+    opacity: 1;
+    margin: 10px;
+    background-color: #5BD1D9;
+    border: 0.1px solid rgb(255, 255, 255);
+    font-size: small;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.form p{
+    color: #ffffff;
+    
+}
+
+.form p button{
+    height: 25px;
+    width: 65px;
+    background-color: #5bd1d9;
+    border: 0.1px solid rgb(255, 255, 255);
+    border-radius: 40px;
+    font-size: smaller;
+}
